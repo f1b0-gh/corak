@@ -1,0 +1,32 @@
+[build-system]
+requires = ["uv_build>=0.11.0,<0.12.0"]
+build-backend = "uv_build"
+
+[project]
+name = "corak"
+version = "0.1.0"
+description = "Combinational Regularity Analysis with Kleene-valued conditions"
+readme = "README.md"
+license = "GPL-3.0-only"
+license-files = ["LICENSE"]
+requires-python = ">=3.11,<3.14"
+dependencies = [
+  "cora @ git+https://github.com/PoliUniLu/cora.git@120bebf3733d50ba80e3fae676d02fafe83a2ef6",
+  "pandas>=2.2,<4",
+  "pydantic>=2.10,<3",
+]
+
+[project.urls]
+Repository = "https://github.com/f1b0-gh/corak"
+
+[dependency-groups]
+dev = ["pytest>=8,<10", "numpy>=1.26"]
+
+[tool.uv]
+override-dependencies = [
+  "nativepetric @ git+https://github.com/PoliUniLu/petric.git@4f9863e8ab98366b61270b10575ced674fa090fb",
+]
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+addopts = "-p no:cacheprovider"
