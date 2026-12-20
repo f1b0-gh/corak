@@ -4,7 +4,7 @@
 
 CORAK is a Python extension to [Combinational Regularity Analysis (CORA)](https://doi.org/10.1177/08944393241275640). The K stands for Kleene's three-valued logic. In addition to yes (`1`) and no (`0`), CORAK can record that a condition has no defined value (`-1`).
 
-Read the one-page research note [When “no vote” becomes “no”](docs/corak-note.md) ([PDF](docs/corak-note.pdf)). Changing one entry makes unanimity appear in the rule for grant approval. Both rules score 100% consistency, but they cover different applications.
+Read the research note [When “no vote” becomes “no”](docs/corak-note.md). Changing one entry makes unanimity appear in the rule for grant approval. Both rules score 100% consistency, but they cover different applications.
 
 ## What can you learn from five applications?
 
